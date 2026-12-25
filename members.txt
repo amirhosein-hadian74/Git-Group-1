@@ -1,7 +1,4 @@
 Amirhisein Hadian
 mehdi mousaei
-<<<<<<< HEAD
-=======
 Mohammad Mehdi Sharifi
->>>>>>> main
 Omid Malekhosseini
